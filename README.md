@@ -17,9 +17,10 @@ Install the requirements:
 pip install .
 ```
 
-or using uv:
+or using [uv](https://docs.astral.sh/uv/):
 
 ```sh
+uv sync
 uv tool install .
 ```
 
