@@ -1,0 +1,13 @@
+[project]
+name = "aw-importer-foqos"
+version = "0.1.0"
+description = "This is a importer that imports foqos (open source iOS phone app blocker) into ActivityWatch"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aw-client>=0.5.15",
+    "watchdog>=6.0.0",
+]
+
+[project.scripts]
+aw-importer-foqos = "aw_importer_foqos:main"
